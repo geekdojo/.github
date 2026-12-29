@@ -17,7 +17,7 @@ images and a four-step quickstart.
 | [rasputin-app-catalog](https://github.com/geekdojo/rasputin-app-catalog) | The app catalog: signed tile bundles, published on their own cadence |
 | [rasputin-agents](https://github.com/geekdojo/rasputin-agents) | Agent-facing install & ops tooling: Claude Code plugin marketplace + portable Agent Skills |
 
-Everything is AGPL-3.0. **Status: alpha** — commodity-hardware proof
+Everything is AGPL-3.0. **Status: beta** — commodity-hardware proof
 phase, running on real hardware today; custom hardware comes later.
 
 Solo-maintained, built in public with AI assistance (each repo carries an
